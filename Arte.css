@@ -107,9 +107,9 @@ h3{
 
 .desc{
     background-color: #caf7ff;
-    text-wrap: wrap;
     border: 3px solid rgb(200, 196, 87);
     min-height: fit-content;
+    min-width: fit-content;
     width: 50%;
     padding: 10px;
     text-align: center;
