@@ -81,10 +81,11 @@ h3{
     display: flex;
     justify-content: space-between;
     padding: 20px;
+    flex-wrap: wrap;
 }
 
 .cuadros .cuadro{
-    border: 60px solid;
+    border: 4em solid;
     border-image-source: url(Arte/Cuadros/Marco.png);
     border-image-slice: 60 75 60 75;
 }
@@ -126,4 +127,5 @@ h3{
     flex-direction: column;
     gap: 20px;
     width: 49%;
+    flex-shrink: 0;
 }
