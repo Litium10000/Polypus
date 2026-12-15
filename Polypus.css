@@ -4,7 +4,6 @@
 }
 
 html{
-    scrollbar-width: none;
     cursor: url(Cursor/fish_cursor.cur), url(Cursor/fish_cursor.png), auto;
 }
 
@@ -12,18 +11,29 @@ html{
     font-family: Pol;
     padding: 0px;
     margin: 0px;
+    scrollbar-width: none;
 }
 
 button, input, a:hover {
     cursor: url(Cursor/fish_cursor_link.cur), url(Cursor/fish_cursor_link.png), auto;
 }
 
+#filtro{
+    width: 100vw;
+    height: 100vh;
+    background-image: radial-gradient(rgba(153, 241, 255, 0.062), rgb(26, 125, 179));
+    position: fixed;
+    top: 40px;
+    left: 0px;
+    opacity: 30%;
+    pointer-events: none;
+}
+
 nav{
     background-color: rgba(0, 170, 255, 0.5);
     position: sticky;
     top: 0px;
-    margin: auto;
-    padding: 10px;
+    height: 40px;
     display: flex;
     justify-content: space-evenly;
     align-items: center;
@@ -67,17 +77,57 @@ h2{
     color: rgb(18, 35, 63);
 }
 
-#notheader{
+body{
     background-image: linear-gradient(rgb(161, 241, 255),rgb(0, 0, 28));
     background-repeat: no-repeat;
     background-size: cover;
-    min-height: 100vh;
+    height: 8888vh;
+    width: 100vw;
+    position: relative;
 }
 
-h3{
-    font-size: 2em;
-    text-align: center;
-    text-decoration: underline 2px;
+.shh{
+    position: absolute;
+    bottom: 80px;
+    width: 400px;
+    border: 40px solid;
+    border-image-source: url(Arte/Cuadros/Marco.png);
+    border-image-slice: 60 75 60 75;
+    margin-left: calc(50vw - 240px);
+}
+
+.left{
+    position: absolute;
+    bottom: 150px;
+    left: 150px;
+}
+
+.right{
+    position: absolute;
+    bottom: 150px;
+    right: 150px;
+}
+
+.left p{
+    color: rgb(134, 18, 18);
+    font-size: 5em;
+}
+
+.right p{
+    color: rgb(134, 18, 18);
+    font-size: 5em;
+}
+
+.Velas{
+    display: flex;
+    width: 100vw;
+    justify-content: space-evenly;
+    position: absolute;
+    bottom: 0px;
+}
+
+.vela{
+    width: 80px;
 }
 
 a{
@@ -94,11 +144,4 @@ a{
 
 #Polypusito img:hover{
     width: 110px;
-}
-
-#parche{
-    position: fixed;
-    bottom: 0px;
-    left: 0px;
-    overflow: hidden;
 }

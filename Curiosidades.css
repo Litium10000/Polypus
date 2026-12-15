@@ -1,0 +1,77 @@
+@font-face {
+    font-family: Pol;
+    src: url(Fonts/Pol.ttf);
+}
+
+html{
+    cursor: url(Cursor/fish_cursor.cur), url(Cursor/fish_cursor.png), auto;
+}
+
+*{
+    font-family: Pol;
+    padding: 0px;
+    margin: 0px;
+    scrollbar-width: none;
+}
+
+button, input, a:hover {
+    cursor: url(Cursor/fish_cursor_link.cur), url(Cursor/fish_cursor_link.png), auto;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+body{
+    background-image: linear-gradient(rgb(161, 241, 255),rgb(0, 0, 28));
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+#filtro{
+    width: 100vw;
+    height: 100vh;
+    background-image: radial-gradient(rgba(153, 241, 255, 0.062), rgb(26, 125, 179));
+    position: fixed;
+    top: 40px;
+    left: 0px;
+    opacity: 30%;
+    pointer-events: none;
+}
+
+nav{
+    background-color: rgba(9, 150, 221, 0.5);
+    position: sticky;
+    top: 0px;
+    height: 40px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+nav a{
+    color: rgb(18, 35, 63);
+}
+
+nav a:hover{
+    letter-spacing: 5px;
+    text-decoration: underline 2px rgb(150, 255, 255);
+}
+
+#aca{
+    color: rgb(21, 122, 180);
+    text-decoration: underline rgb(19, 82, 137);
+}
+
+#Polypusito img{
+    position: fixed;
+    bottom: 0px;
+    right: 0px;
+    width: 100px;
+}
+
+#Polypusito img:hover{
+    width: 110px;
+}

@@ -3,20 +3,49 @@
     src: url(Fonts/Pol.ttf);
 }
 
+html{
+    cursor: url(Cursor/fish_cursor.cur), url(Cursor/fish_cursor.png), auto;
+}
+
 *{
-    cursor: url(Cursor/fish_cursor.png), auto;
-    scrollbar-width: none;
+    font-family: Pol;
     padding: 0px;
     margin: 0px;
-    font-family: Pol;
+    scrollbar-width: none;
+}
+
+button, input, a:hover {
+    cursor: url(Cursor/fish_cursor_link.cur), url(Cursor/fish_cursor_link.png), auto;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+body{
+    background-image: linear-gradient(rgb(161, 241, 255),rgb(0, 0, 28));
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+#filtro{
+    width: 100vw;
+    height: 100vh;
+    background-image: radial-gradient(rgba(153, 241, 255, 0.062), rgb(26, 125, 179));
+    position: fixed;
+    top: 40px;
+    left: 0px;
+    opacity: 30%;
+    pointer-events: none;
 }
 
 nav{
-    background-color: rgba(0, 170, 255, 0.5);
+    background-color: rgba(9, 150, 221, 0.5);
     position: sticky;
     top: 0px;
-    margin: auto;
-    padding: 10px;
+    height: 40px;
     display: flex;
     justify-content: space-evenly;
     align-items: center;
@@ -36,15 +65,15 @@ nav a:hover{
     text-decoration: underline rgb(19, 82, 137);
 }
 
-body{
-    background-image: linear-gradient(rgb(161, 241, 255),rgb(0, 0, 28));
-    background-repeat: no-repeat;
-    background-size: cover;
-    min-height: 100vh;
+#Polypusito img{
+    position: fixed;
+    bottom: 0px;
+    right: 0px;
+    width: 100px;
 }
 
-button, input, a:hover {
-    cursor: url(Cursor/fish_cursor_link.png), auto;
+#Polypusito img:hover{
+    width: 110px;
 }
 
 h3{
@@ -69,7 +98,7 @@ a{
     width: 110px;
 }
 
-.fotos{
+.galeria{
     margin: auto;
     max-height: 550px;
     max-width: 80%;
@@ -81,11 +110,11 @@ a{
     padding: 20px;
 }
 
-.fotos img {
+.galeria img {
     border-radius: 20px;
 }
 
-.fotos img:hover{
+.galeria img:hover{
     border: 3px solid rgba(84, 188, 202, 0.892);
 }
 
